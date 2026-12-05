@@ -3,8 +3,8 @@ export const profile = {
   role: 'Full Stack Developer',
   location: 'Lucknow, Uttar Pradesh',
   email: 'kushwahakaushal173@gmail.com',
-  github: 'https://github.com/your-username', // Replace with your GitHub profile URL
-  resumePath: '/resume.pdf', // Place resume.pdf inside the public/ folder
+  github: 'https://github.com/Kaushal-Kushawha', // Replace with your GitHub profile URL
+  resumePath: '/src/assets/Kaushal_s_Resume.pdf', // Place resume.pdf inside the public/ folder
   status: 'Available for full-time roles and freelance projects',
 };
 
@@ -39,7 +39,7 @@ export const projects = [
       'Implemented MongoDB document collections to manage room inventories, pricing, and hotel details.',
       'Crafted mobile-first user interfaces using React and Tailwind CSS with high usability benchmarks.',
     ],
-    githubUrl: 'https://github.com/your-username/homestay', // Replace with your repository URL
+    githubUrl: 'https://github.com/Kaushal-Kushawha', // Replace with your repository URL
     liveUrl: '',
   },
 {
@@ -62,7 +62,7 @@ contributions: [
 'Integrated frontend components with backend APIs to retrieve state-specific data.',
 'Designed a user-friendly layout for presenting historical places and cultural information.',
 ],
-githubUrl: 'https://github.com/YOUR_USERNAME/YOUR_REPOSITORY',
+githubUrl: 'https://github.com/Kaushal-Kushawha',
 liveUrl: '',
 }
 ];
