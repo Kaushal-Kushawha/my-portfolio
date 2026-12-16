@@ -2,7 +2,7 @@
 
 A responsive, single-page developer portfolio built with React, Vite, and Tailwind CSS v4. Designed with an editorial aesthetic—warm ivory surfaces, dark ink typography, serif headlines, fine dividers, and a restrained terracotta accent—to present full-stack MERN projects, internship experience, technical skills, and academic credentials clearly for recruiters and freelance clients.
 
-**Live Demo:** [`[Add your deployed URL here, e.g. Vercel or Netlify link]`](https://my-portfolio-pink-six-18.vercel.app/)
+**Live Demo:**(https://my-portfolio-pink-six-18.vercel.app/)
 
 ---
 
