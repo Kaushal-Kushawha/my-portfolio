@@ -111,4 +111,4 @@ kaushal-portfolio/
 - **Role:** Full Stack Developer (MERN Stack)
 - **Location:** Lucknow, Uttar Pradesh
 - **Email:** [kushwahakaushal173@gmail.com](mailto:kushwahakaushal173@gmail.com)
-- **GitHub:** `https://github.com/<your-username>`
+- **GitHub:** `https://github.com/<Kaushal-Kushwaha>`
