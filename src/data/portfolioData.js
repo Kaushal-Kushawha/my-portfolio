@@ -4,7 +4,7 @@ export const profile = {
   location: 'Lucknow, Uttar Pradesh',
   email: 'kushwahakaushal173@gmail.com',
   github: 'https://github.com/Kaushal-Kushawha', // Replace with your GitHub profile URL
-  resumePath: '/src/assets/Kaushal_s_Resume.pdf', // Place resume.pdf inside the public/ folder
+  resumePath: '../../public/Kaushal_s_Resume.pdf', // Place resume.pdf inside the public/ folder
   status: 'Available for full-time roles and freelance projects',
 };
 
